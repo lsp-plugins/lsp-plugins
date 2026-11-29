@@ -73,9 +73,9 @@ Current matrix of hardware architecture and platform (OS) support is:
 
 The table legend is the following:
  * F - Full support.
- * C - The code does compile, not enough knowledge about it's correct work.
+ * C - The code does compile, not enough knowledge about its correctness.
  * E - Experimental support, not enough feedback from users.
- * U - Unknown, the code may be built but the correctness of it's work has not been tested.
+ * U - Unknown, the code may be built but its correctness has not been tested.
  * N - No support, the code may compile but the work has not been tested.
 
 
