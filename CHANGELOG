@@ -58,7 +58,7 @@
   * Parametric Equalizer.
 * Changed numbering of dynamic points in the UI to start with 1 in Dynamics Processor
   and Multiband Dynamics Processor plugin series.
-* Added ability to reset parameter to it's default value in combo boxes by
+* Added ability to reset parameter to its default value in combo boxes by
   double-clicking with the right mouse button.
 * Polling interval of shared memory catalog state became dynamic and varies from
   10 milliseconds when there is some load on catalog up to 320 milliseconds, when
@@ -116,7 +116,7 @@
   * Multiband Gate;
   * Multiband Limiter;
   * Multiband Ring-Modulated Sidechain.
-* Usage of system FreeType library for hosts that provide it's own built-in
+* Usage of system FreeType library for hosts that provide its own built-in
   FreeType library now is turned off by default and can be turned on by
   setting the LSP_WS_FORCE_SYSTEM_FREETYPE=on environment variable.
 * Fixed regression in filter transfer function calculation functions that could
@@ -1070,7 +1070,7 @@
 * Implemented 3D reverb simulator plugin series - Room Builder Mono and Room Builder Stereo.
 * Fixed improper InlineDisplay feature support in LV2 TTL files.
 * Plugin names now have 'LSP' prefix for the LV2 format.
-* Each plugin can now provide it's custom UI class which is derived from common plugin's UI class.
+* Each plugin can now provide its custom UI class which is derived from common plugin's UI class.
 * Code now compiles for the PPC64 architecture.
 * Code now compiles for the IBM s390x architecture.
 * Added command-line option to pass configuration file name for standalone JACK plugins.
@@ -1444,7 +1444,7 @@
 * Plugin UIs now store global configuration in ~/.config/lsp-plugins/lsp-plugins.cfg file.
 * Fixed MIDI output for JACK wrapper.
 * Added avoiding of denormal floating point values that may cause extra CPU performance penalty by
-  modifying MXCSR register value before audio processing stage and restoring it's value after
+  modifying MXCSR register value before audio processing stage and restoring its value after
   audio processing stage.
 
 === 1.0.11 ===

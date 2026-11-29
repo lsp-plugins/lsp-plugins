@@ -476,7 +476,7 @@ Tobbe:
     it's basically an EQ, but it isn't applied until level passes the user defined threshold
     level. Or the inverse version where it is applied when the level drops below the threshold.
 
-    Each parametric band would have it's own threshold / attack / release settings.
+    Each parametric band would have its own threshold / attack / release settings.
     Bonus points if a sidechain can be used for the dynamic triggering. Double bonus points if
     the dynamic triggering can optionally be set up to also (or possibly even exclusively) expand
     or contract the Q level. All the functionality currently exist in the code base, it should mostly
