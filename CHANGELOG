@@ -11,6 +11,10 @@
   * Multiband Dynamics Processor;
   * Multiband Gate;
   * Multiband Expander.
+* Removed bypass from the UI for plugins that do not have it.
+* Many optimizations of DSP code related to mixing, oversampling and memory copying.
+* Significant improvement of RMS and SMA calculation algorithms for Sidechain
+  and Loudness Meter modules.
 
 === 1.2.37 ===
 * Added Minimum Phase filter support by following plugins:
