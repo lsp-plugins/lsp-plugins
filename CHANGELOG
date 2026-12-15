@@ -15,6 +15,8 @@
 * Many optimizations of DSP code related to mixing, oversampling and memory copying.
 * Significant improvement of RMS and SMA calculation algorithms for Sidechain
   and Loudness Meter modules.
+* Fixed broken synchronization of internal KVT storage for VST3 format which could
+  result in not saving instrument/channel text names in the plugin's UI.
 
 === 1.2.37 ===
 * Added Minimum Phase filter support by following plugins:
