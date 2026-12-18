@@ -3,7 +3,7 @@
 *******************************************************************************
 
 === 1.2.38 ===
-* Implemented Stereo Hammer plugin for controlling stereo image of audio track.
+* Implemented Stereo Scissors plugin for controlling stereo image of audio track.
 * Small optimization of dynamic processing units to avoid extra memory copies.
 * Small optimizations of the Clipper and Multiband Clipper plugin series.
 * Several optimizations of Multiband plugin series to avoid extra memory copies:
@@ -17,8 +17,8 @@
   and Loudness Meter modules.
 * Fixed broken synchronization of internal KVT storage for VST3 format which could
   result in not saving instrument/channel text names in the plugin's UI.
-* Added ability to control the gain faders using mouse pointer at any position inside
-  of fader's area in the Mixer plugin series.
+* Added ability to control the gain and balance faders using mouse scroll by holding
+  mouse pointer at any position inside of fader's area in the Mixer plugin series.
 * Added button that allows to dim mixer channels in the Mixer plugin series - the button
   reduces the gain of every channel by 24 dB.
 * Extended the maximum amplification gain for faders up to +36 dB in Mixer plugin series.
