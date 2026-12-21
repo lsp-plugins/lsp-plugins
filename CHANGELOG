@@ -2,6 +2,8 @@
 * RECENT CHANGES
 *******************************************************************************
 
+=== 1.2.39 ===
+
 === 1.2.38 ===
 * Implemented Stereo Scissors plugin for controlling stereo image of audio track.
 * LSP Plugins are now capable with offline audio processing mode: all offline jobs
